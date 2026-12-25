@@ -28,3 +28,6 @@ Initial software research: FREE_ONLY.
 
 ## Public boundary
 Only approved public concepts and verified evidence. No confidential designs or credentials.
+
+
+[Founder declaration and contribution provenance](AUTHORS.md).
